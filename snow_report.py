@@ -8,7 +8,7 @@ from git import Repo  # pip install GitPython
 # ---- SETTINGS ----
 WEBCAM_URL = 0  # 0 for built-in webcam, or your IP cam URL
 REPORT_FILE = "snow_report.txt"
-OPENAI_API_KEY = "your_api_key_here"  # Replace with your key
+OPENAI_API_KEY = "WEBCAM_OPENAIKEY"  # Replace with your key
 REPO_PATH = "/path/to/your/local/repo"  # Replace with path to your cloned GitHub Pages repo
 COMMIT_MESSAGE = "Auto-update snow report"
 
